@@ -80,7 +80,3 @@ Enabled **Advanced Audit Policy Configuration** to track authentication, privile
 ## 5. Key Takeaways & Troubleshooting Notes
 
 * **LAPS Pull Architecture:** Firstly, I thought DC01 was the actor that changes the password with LAPS; thus, I didn't update the group policies on the member server and client. And I faced a problem with the password not resetting. Then, I updated with `gpupdate /force` and the problem was solved.
-
-* **Computer vs. User GPO Scope:** [Buraya öz sözlərinlə yaz: `gpresult /r` çıxışında siyasətlərin hansı bölmədə göründüyünü və yoxlama qaydasını]
-
-* **Administrative Tiering:** [Buraya öz sözlərinlə yaz: Domain Admin ilə lokal admin girişlərinin fərqi və LAPS-ın niyə vacib olduğu]
