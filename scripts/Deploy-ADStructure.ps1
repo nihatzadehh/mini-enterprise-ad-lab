@@ -61,4 +61,4 @@ foreach ($u in $Users) {
 Get-ADComputer "SRV01" -ErrorAction SilentlyContinue | Move-ADObject -TargetPath "OU=_CorpComputers,$DomainDN"
 Get-ADComputer "CLIENT01" -ErrorAction SilentlyContinue | Move-ADObject -TargetPath "OU=_CorpComputers,$DomainDN"
 
-Write-Host "The structure is deployed" -ForegroundColor Green
+Write-Host "AD structure is deployed" -ForegroundColor Green
