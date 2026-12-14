@@ -13,9 +13,9 @@ The environment runs on an isolated VMware LAN segment (`CorpNet` - `10.10.10.0/
 
 | Hostname | OS | Role | IP Address |
 | :--- | :--- | :--- | :--- |
-| **DC01** | Windows Server 2022 | Domain Controller, DNS, GPO, LAPS | `10.10.10.10` |
-| **SRV01** | Windows Server 2022 | Member Server (File / App Services) | `10.10.10.20` |
-| **CLIENT01** | Windows 10/11 | Corporate Workstation | `10.10.10.30` |
+| **DC01** | Windows Server 2025 | Domain Controller, DNS, GPO, LAPS | `10.10.10.10` |
+| **SRV01** | Windows Server 2025 | Member Server (File / App Services) | `10.10.10.20` |
+| **CLIENT01** | Windows 10 | Corporate Workstation | `10.10.10.30` |
 
 
 ![Domain Structure](screenshots/structure.png)
